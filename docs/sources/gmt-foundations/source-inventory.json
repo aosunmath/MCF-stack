@@ -2997,6 +2997,22 @@
       "checked_passages": [
         "Main Theorem and Corollary 1.1.1, (1.1.1)–(1.1.5), Section 2, Sections 3–5; pp. 858–863 and construction."
       ]
+    },
+    {
+      "bibliography_key": "CatPalasek2026",
+      "filename": "palasek-shrinking-torus-v1.pdf",
+      "title": "A shrinking torus without rotational symmetry",
+      "edition": "arXiv:2611.41789v1",
+      "sha256": "395631631ff42dfd59462f814ecaedfce1fe94c914f5e40bd0cc9738e1c904ed",
+      "pdf_pages": 44,
+      "role": "Computer-assisted construction of both tori, entropy bounds, and spectral and local uniqueness results.",
+      "redistributed": false,
+      "review_status": "selected-passages-checked",
+      "checked_passages": [
+        "Theorems 1.1, 1.3, and 1.6, Corollaries 1.2, 1.4, 1.5, and 1.7, and Sections 1.4–1.6.",
+        "Equations (2.1), (2.7), and (2.10), Proposition 2.5, Proposition 4.1, and Sections 4.1 and 4.8.",
+        "Sections 5.3–5.4, Section 6.7, Sections 7.1–7.3, Remark 7.6, and Appendix A."
+      ]
     }
   ],
   "pagination": "Citations specify printed source pages, PDF pages where relevant, and original theorem numbers. Reader numbering is generated independently.",

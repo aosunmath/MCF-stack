@@ -279,80 +279,92 @@
     "section": "shao-zou-shrinkers-with-any-prescribed-number-of-ends"
   },
   {
+    "route": "sections/a-shrinking-torus-without-rotational-symmetry",
+    "title": "2.40 A shrinking torus without rotational symmetry (Palasek, 2026)",
+    "chapter": "shrinkers",
+    "section": "a-shrinking-torus-without-rotational-symmetry"
+  },
+  {
+    "route": "sections/a-rotational-shrinking-torus-from-a-fourier-construction",
+    "title": "2.41 A rotational shrinking torus from a Fourier construction (Palasek, 2026)",
+    "chapter": "shrinkers",
+    "section": "a-rotational-shrinking-torus-from-a-fourier-construction"
+  },
+  {
     "route": "sections/complete-bi-rotational-shrinking-continuations",
-    "title": "2.40 Complete bi-rotational shrinking continuations (Angenent–Ilmanen–Velázquez, 2002; Neto, 2026)",
+    "title": "2.42 Complete bi-rotational shrinking continuations (Angenent–Ilmanen–Velázquez, 2002; Neto, 2026)",
     "chapter": "shrinkers",
     "section": "complete-bi-rotational-shrinking-continuations"
   },
   {
     "route": "sections/products-of-closed-shrinking-curves",
-    "title": "2.41 Products of closed shrinking curves",
+    "title": "2.43 Products of closed shrinking curves",
     "chapter": "shrinkers",
     "section": "products-of-closed-shrinking-curves"
   },
   {
     "route": "sections/higher-codimension-spherical-shrinkers",
-    "title": "2.42 Higher-codimension spherical shrinkers",
+    "title": "2.44 Higher-codimension spherical shrinkers",
     "chapter": "shrinkers",
     "section": "higher-codimension-spherical-shrinkers"
   },
   {
     "route": "sections/the-lee-wang-self-shrinking-mobius-bundle",
-    "title": "2.43 An embedded self-shrinking Möbius bundle (Lee–Mu-Tao Wang, 2007)",
+    "title": "2.45 An embedded self-shrinking Möbius bundle (Lee–Mu-Tao Wang, 2007)",
     "chapter": "shrinkers",
     "section": "the-lee-wang-self-shrinking-mobius-bundle"
   },
   {
     "route": "sections/compact-periodic-lagrangian-quadric-shrinkers",
-    "title": "2.44 Compact periodic Lagrangian quadric shrinkers",
+    "title": "2.46 Compact periodic Lagrangian quadric shrinkers",
     "chapter": "shrinkers",
     "section": "compact-periodic-lagrangian-quadric-shrinkers"
   },
   {
     "route": "sections/noncompact-periodic-lagrangian-shrinkers",
-    "title": "2.45 Noncompact periodic Lagrangian shrinkers",
+    "title": "2.47 Noncompact periodic Lagrangian shrinkers",
     "chapter": "shrinkers",
     "section": "noncompact-periodic-lagrangian-shrinkers"
   },
   {
     "route": "sections/the-clifford-shrinking-torus-in-four-space",
-    "title": "2.46 The Clifford shrinking torus in four-space",
+    "title": "2.48 The Clifford shrinking torus in four-space",
     "chapter": "shrinkers",
     "section": "the-clifford-shrinking-torus-in-four-space"
   },
   {
     "route": "sections/angenent-torus-cylinders",
-    "title": "2.47 Cylinders over embedded rotational shrinking tori",
+    "title": "2.49 Cylinders over embedded rotational shrinking tori",
     "chapter": "shrinkers",
     "section": "angenent-torus-cylinders"
   },
   {
     "route": "sections/park-bi-rotational-shrinking-ends",
-    "title": "2.48 Park bi-rotational shrinking ends",
+    "title": "2.50 Park bi-rotational shrinking ends",
     "chapter": "shrinkers",
     "section": "park-bi-rotational-shrinking-ends"
   },
   {
     "route": "sections/anciaux-shrinkers-with-minimal-legendrian-leaves",
-    "title": "2.49 Lagrangian shrinkers with minimal Legendrian leaves (Anciaux, 2006; Madnick–Wood, 2022)",
+    "title": "2.51 Lagrangian shrinkers with minimal Legendrian leaves (Anciaux, 2006; Madnick–Wood, 2022)",
     "chapter": "shrinkers",
     "section": "anciaux-shrinkers-with-minimal-legendrian-leaves"
   },
   {
     "route": "sections/lee-wang-embedded-quadric-shrinkers",
-    "title": "2.50 Lee–Wang embedded quadric shrinkers",
+    "title": "2.52 Lee–Wang embedded quadric shrinkers",
     "chapter": "shrinkers",
     "section": "lee-wang-embedded-quadric-shrinkers"
   },
   {
     "route": "sections/riedler-shrinkers-from-isoparametric-foliations",
-    "title": "2.51 Riedler shrinkers from isoparametric foliations",
+    "title": "2.53 Riedler shrinkers from isoparametric foliations",
     "chapter": "shrinkers",
     "section": "riedler-shrinkers-from-isoparametric-foliations"
   },
   {
     "route": "sections/yamamoto-lagrangian-shrinkers-in-calabi-yau-cones",
-    "title": "2.52 Yamamoto Lagrangian shrinkers in Calabi–Yau cones",
+    "title": "2.54 Yamamoto Lagrangian shrinkers in Calabi–Yau cones",
     "chapter": "shrinkers",
     "section": "yamamoto-lagrangian-shrinkers-in-calabi-yau-cones"
   },

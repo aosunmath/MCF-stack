@@ -3995,6 +3995,154 @@
       }
     },
     {
+      "label": "ex:catalogue-palasek-nonrotational-torus",
+      "notes": "",
+      "citations": [
+        "CatPalasek2026"
+      ],
+      "cases": [
+        {
+          "name": "Torus with threefold rotational symmetry",
+          "ambient": [
+            "r3"
+          ],
+          "dimension": "surface",
+          "topology": "Torus S¹ × S¹",
+          "genus": {
+            "key": "1",
+            "text": "1"
+          },
+          "ends": {
+            "key": "0",
+            "text": "0 (compact)"
+          },
+          "compact": true,
+          "entropy": {
+            "status": "bound",
+            "text": "λ ∈ [1.8525673197, 1.8525795254]. Proved enclosure in Palasek, (5.4) and Lemma 5.2.",
+            "upper": 1.8525795254
+          },
+          "gaussian": {
+            "status": "bound",
+            "text": "F₀,₁ = λ ∈ [1.8525673197, 1.8525795254]. Proved enclosure in Palasek, (5.4) and Lemma 5.2. Equality holds for the closed normalized shrinker.",
+            "upper": 1.8525795254
+          },
+          "embeddedness": {
+            "key": "embedded",
+            "text": "Palasek proves embeddedness using Gaussian area below 2 for a closed immersed shrinker."
+          }
+        }
+      ],
+      "title": "A shrinking torus without rotational symmetry (Palasek, 2026)",
+      "section": "a-shrinking-torus-without-rotational-symmetry",
+      "category": "shrinkers",
+      "tag": "7ECDA757325A",
+      "model": "palasek-nonrotational-torus",
+      "illustration_status": "Numerical Fourier approximation",
+      "chronology": {
+        "title": "A shrinking torus without rotational symmetry (Palasek, 2026)",
+        "name": "A shrinking torus without rotational symmetry",
+        "date": "2026-11-30",
+        "earliest_reference": "CatPalasek2026",
+        "references": [
+          {
+            "authors": [
+              "Palasek"
+            ],
+            "date": "2026-11-30",
+            "kind": "arxiv",
+            "url": "https://arxiv.org/abs/2611.41789v1",
+            "evidence": "arXiv submission history, version 1: 2026-11-30. Checked 2026-12-01.",
+            "key": "CatPalasek2026",
+            "background": "",
+            "credit_review": {
+              "role": "construction",
+              "locator": "Theorem 1.1, Proposition 4.1, and Sections 4–5",
+              "note": "Constructs a closed embedded torus with full symmetry group D₃ × ℤ₂ by a computer-assisted Fourier argument.",
+              "reviewed_url": "https://arxiv.org/abs/2611.41789v1"
+            }
+          }
+        ],
+        "construction_references": [
+          "CatPalasek2026"
+        ]
+      }
+    },
+    {
+      "label": "ex:catalogue-palasek-rotational-torus",
+      "notes": "Separate Fourier construction. Its identification with the Angenent and Drugan–Nguyen tori is unresolved in the paper.",
+      "citations": [
+        "CatPalasek2026"
+      ],
+      "cases": [
+        {
+          "name": "Rotational Fourier torus",
+          "ambient": [
+            "r3"
+          ],
+          "dimension": "surface",
+          "topology": "Torus S¹ × S¹",
+          "genus": {
+            "key": "1",
+            "text": "1"
+          },
+          "ends": {
+            "key": "0",
+            "text": "0 (compact)"
+          },
+          "compact": true,
+          "entropy": {
+            "status": "bound",
+            "text": "λ ∈ [1.85121667167, 1.85121667169]. Proved enclosure in Palasek, Theorem 1.6 and (7.2).",
+            "upper": 1.85121667169
+          },
+          "gaussian": {
+            "status": "bound",
+            "text": "F₀,₁ = λ ∈ [1.85121667167, 1.85121667169]. Proved enclosure in Palasek, Theorem 1.6 and (7.2). Equality holds for the closed normalized shrinker.",
+            "upper": 1.85121667169
+          },
+          "embeddedness": {
+            "key": "embedded",
+            "text": "Palasek proves embeddedness using Gaussian area below 2 for a closed immersed shrinker."
+          }
+        }
+      ],
+      "title": "A rotational shrinking torus from a Fourier construction (Palasek, 2026)",
+      "section": "a-rotational-shrinking-torus-from-a-fourier-construction",
+      "category": "shrinkers",
+      "tag": "696C63E08038",
+      "model": "palasek-rotational-torus",
+      "illustration_status": "Numerical Fourier approximation",
+      "chronology": {
+        "title": "A rotational shrinking torus from a Fourier construction (Palasek, 2026)",
+        "name": "A rotational shrinking torus from a Fourier construction",
+        "date": "2026-11-30",
+        "earliest_reference": "CatPalasek2026",
+        "references": [
+          {
+            "authors": [
+              "Palasek"
+            ],
+            "date": "2026-11-30",
+            "kind": "arxiv",
+            "url": "https://arxiv.org/abs/2611.41789v1",
+            "evidence": "arXiv submission history, version 1: 2026-11-30. Checked 2026-12-01.",
+            "key": "CatPalasek2026",
+            "background": "",
+            "credit_review": {
+              "role": "construction",
+              "locator": "Theorem 1.6, Sections 7.1–7.3, and Remark 7.6",
+              "note": "Proves existence by a separate Fourier construction. Identification with the Angenent and Drugan–Nguyen constructions is open in the source.",
+              "reviewed_url": "https://arxiv.org/abs/2611.41789v1"
+            }
+          }
+        ],
+        "construction_references": [
+          "CatPalasek2026"
+        ]
+      }
+    },
+    {
       "label": "ex:catalogue-birotational-shrinkers",
       "notes": "Source construction and dimension restrictions are stated on the reading page. Illustrations have their own accuracy labels. The AIV proper embedded cases are separate from arbitrary continued profiles. Fattening is asserted for a selected infinite subsequence; compact gluing is not claimed.",
       "citations": [

@@ -2019,6 +2019,30 @@
       ],
       "dependencies": [],
       "formal_verification": "none"
+    },
+    {
+      "label": "ex:catalogue-palasek-nonrotational-torus",
+      "title": "A shrinking torus without rotational symmetry",
+      "kind": "example",
+      "file": "catalogue-palasek.tex",
+      "status": "cited-example",
+      "citations": [
+        "CatPalasek2026"
+      ],
+      "dependencies": [],
+      "formal_verification": "none"
+    },
+    {
+      "label": "ex:catalogue-palasek-rotational-torus",
+      "title": "A rotational shrinking torus from a Fourier construction",
+      "kind": "example",
+      "file": "catalogue-palasek.tex",
+      "status": "cited-example",
+      "citations": [
+        "CatPalasek2026"
+      ],
+      "dependencies": [],
+      "formal_verification": "none"
     }
   ],
   "external_proof_dependencies": [

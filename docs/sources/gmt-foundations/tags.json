@@ -2896,5 +2896,41 @@
     "page": "tag/63A8D902/index.html",
     "canonical_tag": "0B7679E73801",
     "anchor": ""
+  },
+  {
+    "tag": "1A0DD8E9",
+    "label": "sec:catalogue-palasek-nonrotational-torus",
+    "title": "161 A shrinking torus without rotational symmetry",
+    "kind": "chapter",
+    "page": "tag/1A0DD8E9/index.html",
+    "canonical_tag": "BC3C0D57D8DF",
+    "anchor": ""
+  },
+  {
+    "tag": "E1B1E8C2",
+    "label": "ex:catalogue-palasek-nonrotational-torus",
+    "title": "Example 161.1",
+    "kind": "example",
+    "page": "tag/E1B1E8C2/index.html",
+    "canonical_tag": "7ECDA757325A",
+    "anchor": ""
+  },
+  {
+    "tag": "79ED7849",
+    "label": "sec:catalogue-palasek-rotational-torus",
+    "title": "162 A rotational shrinking torus from a Fourier construction",
+    "kind": "chapter",
+    "page": "tag/79ED7849/index.html",
+    "canonical_tag": "29C2E0D8948F",
+    "anchor": ""
+  },
+  {
+    "tag": "D337C50F",
+    "label": "ex:catalogue-palasek-rotational-torus",
+    "title": "Example 162.1",
+    "kind": "example",
+    "page": "tag/D337C50F/index.html",
+    "canonical_tag": "696C63E08038",
+    "anchor": ""
   }
 ]
