@@ -1175,6 +1175,15 @@
       "url": "https://arxiv.org/abs/1204.4921",
       "evidence": "arXiv submission history, version 1: 2012-04-22. Checked 2026-11-09."
     },
+    "CatPalasek2026": {
+      "authors": [
+        "Palasek"
+      ],
+      "date": "2026-11-30",
+      "kind": "arxiv",
+      "url": "https://arxiv.org/abs/2611.41789v1",
+      "evidence": "arXiv submission history, version 1: 2026-11-30. Checked 2026-12-01."
+    },
     "CatPark2026": {
       "authors": [
         "Park"
@@ -3349,6 +3358,36 @@
           "role": "construction",
           "locator": "Main Theorem and Corollary 1.1.1; Sections 3–5",
           "note": "Proves post-singularity smoothing and bounded mean curvature; credits formal matching to Angenent–Ilmanen–Velázquez."
+        }
+      }
+    },
+    "ex:catalogue-palasek-nonrotational-torus": {
+      "name": "A shrinking torus without rotational symmetry",
+      "references": [
+        "CatPalasek2026"
+      ],
+      "background_references": {},
+      "credit_reviews": {
+        "CatPalasek2026": {
+          "role": "construction",
+          "locator": "Theorem 1.1, Proposition 4.1, and Sections 4–5",
+          "note": "Constructs a closed embedded torus with full symmetry group D₃ × ℤ₂ by a computer-assisted Fourier argument.",
+          "reviewed_url": "https://arxiv.org/abs/2611.41789v1"
+        }
+      }
+    },
+    "ex:catalogue-palasek-rotational-torus": {
+      "name": "A rotational shrinking torus from a Fourier construction",
+      "references": [
+        "CatPalasek2026"
+      ],
+      "background_references": {},
+      "credit_reviews": {
+        "CatPalasek2026": {
+          "role": "construction",
+          "locator": "Theorem 1.6, Sections 7.1–7.3, and Remark 7.6",
+          "note": "Proves existence by a separate Fourier construction. Identification with the Angenent and Drugan–Nguyen constructions is open in the source.",
+          "reviewed_url": "https://arxiv.org/abs/2611.41789v1"
         }
       }
     }

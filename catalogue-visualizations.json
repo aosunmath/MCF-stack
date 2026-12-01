@@ -2510,6 +2510,46 @@
       "alt": "Type-II smoothing after a Simons-cone singularity. Numerical forward PDE with regularized singular trace, smooth axis and fixed outer boundary. Grid, domain and rounding comparisons are recorded; this does not certify the singular-limit continuation.",
       "interactive": true,
       "credit_anchor": "simons-cone-models"
+    },
+    {
+      "label": "ex:catalogue-palasek-nonrotational-torus",
+      "section": "a-shrinking-torus-without-rotational-symmetry",
+      "title": "A shrinking torus without rotational symmetry",
+      "category": "shrinkers",
+      "citations": [
+        "CatPalasek2026"
+      ],
+      "model": "palasek-nonrotational-torus",
+      "status": "Numerical Fourier approximation",
+      "caption": "The threefold symmetry is visible from above. Drag the sampled Fourier surface to rotate it, or change time to see its homothetic collapse at the origin.",
+      "alt": "Torus with threefold rotational symmetry sampled from Stan Palasek’s Fourier coefficients.",
+      "interactive": true,
+      "credit_anchor": "palasek-tori",
+      "supplementary": [
+        {
+          "model": "palasek-torus-sections",
+          "status": "Numerical Fourier sections",
+          "caption": "Horizontal sections through the origin and two symmetry-plane meridians at t = −1. The dashed rotational reference is Palasek’s comparison torus in both panels.",
+          "alt": "The horizontal section has two threefold-symmetric curves. The two meridians are distinct and are shown with the rotational comparison profile.",
+          "interactive": false,
+          "credit_anchor": "palasek-tori"
+        }
+      ]
+    },
+    {
+      "label": "ex:catalogue-palasek-rotational-torus",
+      "section": "a-rotational-shrinking-torus-from-a-fourier-construction",
+      "title": "A rotational shrinking torus from a Fourier construction",
+      "category": "shrinkers",
+      "citations": [
+        "CatPalasek2026"
+      ],
+      "model": "palasek-rotational-torus",
+      "status": "Numerical Fourier approximation",
+      "caption": "This is the paper’s rotational comparison torus. Its Fourier profile agrees numerically with Angenent’s shooting torus, and the identification remains open in the source.",
+      "alt": "Rotational Fourier torus sampled from Stan Palasek’s Fourier coefficients.",
+      "interactive": true,
+      "credit_anchor": "palasek-tori"
     }
   ]
 }

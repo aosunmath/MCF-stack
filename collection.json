@@ -64,7 +64,9 @@
         "shrinking-ends-asymptotic-to-isoparametric-cones",
         "park-bi-rotational-shrinking-ends",
         "yamamoto-lagrangian-shrinkers-in-calabi-yau-cones",
-        "noncompact-periodic-lagrangian-shrinkers"
+        "noncompact-periodic-lagrangian-shrinkers",
+        "a-shrinking-torus-without-rotational-symmetry",
+        "a-rotational-shrinking-torus-from-a-fourier-construction"
       ],
       "description": "Homothetically shrinking solutions: explicit models, immersed curves and spheres, toroidal and higher-codimension constructions."
     },

@@ -9677,6 +9677,86 @@
           }
         }
       ]
+    },
+    {
+      "label": "ex:catalogue-palasek-nonrotational-torus",
+      "notes": "",
+      "citations": [
+        "CatPalasek2026"
+      ],
+      "cases": [
+        {
+          "name": "Torus with threefold rotational symmetry",
+          "ambient": [
+            "r3"
+          ],
+          "dimension": "surface",
+          "topology": "Torus S¹ × S¹",
+          "genus": {
+            "key": "1",
+            "text": "1"
+          },
+          "ends": {
+            "key": "0",
+            "text": "0 (compact)"
+          },
+          "compact": true,
+          "entropy": {
+            "status": "bound",
+            "text": "λ ∈ [1.8525673197, 1.8525795254]. Proved enclosure in Palasek, (5.4) and Lemma 5.2.",
+            "upper": 1.8525795254
+          },
+          "gaussian": {
+            "status": "bound",
+            "text": "F₀,₁ = λ ∈ [1.8525673197, 1.8525795254]. Proved enclosure in Palasek, (5.4) and Lemma 5.2. Equality holds for the closed normalized shrinker.",
+            "upper": 1.8525795254
+          },
+          "embeddedness": {
+            "key": "embedded",
+            "text": "Palasek proves embeddedness using Gaussian area below 2 for a closed immersed shrinker."
+          }
+        }
+      ]
+    },
+    {
+      "label": "ex:catalogue-palasek-rotational-torus",
+      "notes": "Separate Fourier construction. Its identification with the Angenent and Drugan–Nguyen tori is unresolved in the paper.",
+      "citations": [
+        "CatPalasek2026"
+      ],
+      "cases": [
+        {
+          "name": "Rotational Fourier torus",
+          "ambient": [
+            "r3"
+          ],
+          "dimension": "surface",
+          "topology": "Torus S¹ × S¹",
+          "genus": {
+            "key": "1",
+            "text": "1"
+          },
+          "ends": {
+            "key": "0",
+            "text": "0 (compact)"
+          },
+          "compact": true,
+          "entropy": {
+            "status": "bound",
+            "text": "λ ∈ [1.85121667167, 1.85121667169]. Proved enclosure in Palasek, Theorem 1.6 and (7.2).",
+            "upper": 1.85121667169
+          },
+          "gaussian": {
+            "status": "bound",
+            "text": "F₀,₁ = λ ∈ [1.85121667167, 1.85121667169]. Proved enclosure in Palasek, Theorem 1.6 and (7.2). Equality holds for the closed normalized shrinker.",
+            "upper": 1.85121667169
+          },
+          "embeddedness": {
+            "key": "embedded",
+            "text": "Palasek proves embeddedness using Gaussian area below 2 for a closed immersed shrinker."
+          }
+        }
+      ]
     }
   ]
 }

@@ -87,6 +87,8 @@ function init(figure, data) {
   }
   const resetState=()=>({yaw:data.flat?0:.64,pitch:data.flat?-Math.PI/2:(data.view?.pitch??.43),zoom:1,fourD:.55});
   let state=resetState(), vertices=data.vertices, dragging=null, wire=false, scheduled=false;
+  const shrinking=data.dynamic?.kind==='shrinker-homothety';
+  let homothety=1;
   let degrees=data.revolution?.degrees??360, meridian=false, cutaway=false, cutButton;
   let visibleFaces=revolutionFaces(data,degrees), resetRevolution=()=>{};
   const lo=[0,1,2].map(i=>Math.min(...vertices.map(p=>p[i])));
@@ -106,7 +108,7 @@ function init(figure, data) {
       canvas.width=Math.round(width*dpr);canvas.height=Math.round(height*dpr);
     }
     ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,width,height);
-    let scale=Math.min(width*.43/((data.view?.horizontalRadius??radius)||1),height*.42/(radius||1))*state.zoom;
+    let scale=Math.min(width*.43/((data.view?.horizontalRadius??radius)||1),height*.42/(radius||1))*state.zoom*homothety;
     if(meridian){
       const curve=data.revolution.meridian;
       const rmax=Math.max(...curve.map(p=>p[0])),zmax=Math.max(...curve.map(p=>Math.abs(p[1])));
@@ -143,8 +145,8 @@ function init(figure, data) {
       const rgb=(data.palette?.[data.faceGroups?.[index]]??palette).map(base=>Math.round(base*light+255*(1-light)*.25));
       ctx.beginPath();polygon.forEach((p,j)=>j?ctx.lineTo(...p):ctx.moveTo(...p));ctx.closePath();
       ctx.fillStyle=`rgb(${rgb.join(',')})`;ctx.fill();
-      // Cover antialias seams between adjacent triangles in the cutaway mesh.
-      if((data.revolution||data.cutaway)&&!wire){ctx.strokeStyle=ctx.fillStyle;ctx.lineWidth=data.view?.seamWidth??.4;ctx.stroke();}
+      // Cover antialias seams between adjacent triangles in selected surface meshes.
+      if((data.revolution||data.cutaway||shrinking)&&!wire){ctx.strokeStyle=ctx.fillStyle;ctx.lineWidth=data.view?.seamWidth??.4;ctx.stroke();}
       if(wire){ctx.strokeStyle='rgba(24,63,82,.32)';ctx.lineWidth=.5;ctx.stroke();}
     }
     ctx.strokeStyle='#21667f';ctx.lineWidth=2.5;
@@ -257,6 +259,28 @@ function init(figure, data) {
     const input=document.createElement('input');input.type='range';input.min=String(data.dynamic.min);input.max=String(data.dynamic.max);input.step='.02';input.value=String(data.dynamic.value);input.setAttribute('aria-label','Ancient oval time');
     input.addEventListener('input',()=>{const t=Number(input.value);vertices=ancientOval(t);data.paths=[Array.from({length:vertices.length},(_,i)=>i)];points=centered();output.textContent=`t = ${t.toFixed(2)}`;requestDraw();});
     label.append(output,input);figure.querySelector('.soliton-controls').append(label);
+  }
+  if(shrinking){
+    const controls=figure.querySelector('.soliton-controls');
+    const label=document.createElement('label'),output=document.createElement('output');
+    const input=document.createElement('input');
+    input.type='range';input.min=String(data.dynamic.min);input.max=String(data.dynamic.max);
+    input.step='.01';input.value=String(data.dynamic.value);
+    input.setAttribute('aria-label','Shrinking torus time');
+    const updateTime=()=>{
+      const time=input.valueAsNumber;
+      homothety=Math.sqrt(-time);
+      output.textContent=`t = ${time.toFixed(2).replace('-', '−')}`;
+      canvas.dataset.time=String(time);canvas.dataset.scale=String(homothety);requestDraw();
+    };
+    input.addEventListener('input',updateTime);
+    label.append(output,input);controls.append(label);
+    const top=document.createElement('button');
+    top.type='button';top.textContent='Top view';
+    top.addEventListener('click',()=>{state.yaw=0;state.pitch=Math.PI/2;requestDraw();});
+    controls.append(top);
+    figure.querySelector('.soliton-help').textContent='Drag to rotate. Use + / − to zoom. Move time toward zero to shrink the surface at a fixed viewing scale.';
+    updateTime();
   }
   if(['torus-curve','helix','dense-torus','rotating-soliton'].includes(data.dynamic?.kind)){
     const label=document.createElement('label'),output=document.createElement('output');

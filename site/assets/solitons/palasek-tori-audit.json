@@ -1,0 +1,71 @@
+{
+  "source_revision": "48a959f1892b964eacb0eca66deee407888b1c4a",
+  "mesh_shape": [
+    72,
+    72
+  ],
+  "cases": {
+    "nonrotational": {
+      "input": "existence/ubar_T250.json",
+      "sha256": "2d18bb2ec3276ef0db121a767498e854869f0b49e472d03f210860a31dce04f5",
+      "modes": 45812,
+      "sigma": 1.1560357696393733,
+      "coarse": {
+        "grid_per_parameter": 192,
+        "gaussian_area": 1.8525734225506565,
+        "minimum_area_element": 0.15574633541415822,
+        "max_shrinker_residual": 2.4497346318153035e-08,
+        "max_conformal_defect": 2.77447185226265e-08,
+        "max_threefold_rotation_error": 1.687538997430238e-14,
+        "outer_equatorial_radius_range": [
+          2.7818344269025217,
+          4.58448100125485
+        ]
+      },
+      "fine": {
+        "grid_per_parameter": 384,
+        "gaussian_area": 1.852573422550925,
+        "minimum_area_element": 0.15574633541415822,
+        "max_shrinker_residual": 2.6872978758918364e-08,
+        "max_conformal_defect": 2.77447185226265e-08,
+        "max_threefold_rotation_error": 1.687538997430238e-14,
+        "outer_equatorial_radius_range": [
+          2.7818344269025217,
+          4.58448100125485
+        ]
+      },
+      "gaussian_area_change": 2.6845192735436285e-13
+    },
+    "rotational": {
+      "input": "rot/ubar_T500.json",
+      "sha256": "530118ccac83597594b23345a97aeff9d6314a3b495ca8853c612fb5b4144cfe",
+      "modes": 923,
+      "sigma": 1.1742314783959917,
+      "coarse": {
+        "grid_per_parameter": 192,
+        "gaussian_area": 1.851216671682193,
+        "minimum_area_element": 0.17633250569025732,
+        "max_shrinker_residual": 4.959921362512887e-14,
+        "max_conformal_defect": 4.263256414560601e-14,
+        "max_threefold_rotation_error": 5.773159728050814e-15,
+        "outer_equatorial_radius_range": [
+          3.314708266554593,
+          3.3147082665545975
+        ]
+      },
+      "fine": {
+        "grid_per_parameter": 384,
+        "gaussian_area": 1.851216671682193,
+        "minimum_area_element": 0.17633250569025732,
+        "max_shrinker_residual": 4.96269692007445e-14,
+        "max_conformal_defect": 4.263256414560601e-14,
+        "max_threefold_rotation_error": 6.217248937900877e-15,
+        "outer_equatorial_radius_range": [
+          3.3147082665545913,
+          3.314708266554598
+        ]
+      },
+      "gaussian_area_change": 0.0
+    }
+  }
+}
